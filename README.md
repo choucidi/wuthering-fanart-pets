@@ -8,7 +8,6 @@
 |---|---|---|
 | `feibi-pet.zip` | 菲比（薄荷绿长发 / 红色连帽卫衣） | 1.9 MB |
 | `fuluoluo-pet.zip` | 弗洛洛（深蓝长发 / 黑白蕾丝围裙） | 2.2 MB |
-| `wuthering-fanart-pets.zip` | 两个角色打包在一起 | 4.1 MB |
 
 ## 规格
 
